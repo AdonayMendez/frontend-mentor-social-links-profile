@@ -15,7 +15,6 @@
   --grey900: hsl(0, 0%, 8%); 
 }
 
-/* 14px = 0.875rem */
 p{
   font-size: 0.875rem; 
 }
@@ -29,28 +28,28 @@ body{
   width: 100vw; 
   height: 100vh; 
   display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
 }
 
 .profile-card-container{
   background-color: var(--grey800);
-  height: 75%;
-  width: 25%; 
+  height: 600px;
+  width: 100%;
+  max-width: 400px; 
   margin: auto;
   border-radius: 10px;
-
   display: flex; 
   flex-direction: column; 
 }
 
 .profile-info-container{
-  /* background-color: red;  */
   height: 40%;
-
   display: flex; 
   flex-direction: column; 
 
   div{
-    /* background-color: pink;  */
     height: 60%; 
     width: 100%; 
     display: flex; 
@@ -126,10 +125,10 @@ body{
    div{
      background-color: var(--green);
 
-      P{
+     P{
         color:var(--grey800)
-      }
+     }
+    } 
   }
- }
 }
 
