@@ -32,24 +32,25 @@ body{
 }
 
 .profile-card-container{
-  background-color: var(--grey700);
-  height: 70%;
+  background-color: var(--grey800);
+  height: 75%;
   width: 25%; 
   margin: auto;
+  border-radius: 10px;
 
   display: flex; 
   flex-direction: column; 
 }
 
 .profile-info-container{
-  background-color: red; 
-  min-height: 40%;
+  /* background-color: red;  */
+  height: 40%;
 
   display: flex; 
   flex-direction: column; 
 
   div{
-    background-color: pink; 
+    /* background-color: pink;  */
     height: 60%; 
     width: 100%; 
     display: flex; 
@@ -68,38 +69,39 @@ body{
     text-align: center; 
     color: var(--white);
     font-weight: 600;
+    font-size: 1.3rem;
   }
 
   p{
+    color: var(--grey700);
     text-align: center; 
-    padding: 5px;
+    padding: 10px;
     color: var(--green);
     font-weight: 700;
+    font-size: .72rem;
   }
 
   .profile-bio{
     color: var(--white);
     font-weight: 400;
-    padding-top: 10px;
+    padding-top: 18px;
     font-size: .80rem;
   }
 }
 
 .social-links-container{
-  background-color: green;
-  height: 60%;
-  /* padding: 20px; */
+  height: 55%;
   display: flex; 
   flex-direction: column; 
-  justify-content: space-around;
-
+  justify-content: center;
+  gap: 15px;
 
   div{
     background-color: var(--grey700);
     height: 100%;
-    width: 90%;
+    width: 85%;
     margin: auto;
-    padding: 15px 0px;
+    padding: 14px 0px;
     border-radius: 10px;
 
     p{
@@ -111,6 +113,23 @@ body{
     }
    }
 
+   div:hover{
+    background-color: var(--green);
 
+    P{
+    color: var(--grey800);
+    }
+   }
+
+  a:focus{
+
+   div{
+     background-color: var(--green);
+
+      P{
+        color:var(--grey800)
+      }
+  }
+ }
 }
 
