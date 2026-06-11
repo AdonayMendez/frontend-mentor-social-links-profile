@@ -20,6 +20,10 @@ p{
   font-size: 0.875rem; 
 }
 
+a{
+  text-decoration: none; 
+}
+
 body{
   background-color: var(--grey900);
   width: 100vw; 
@@ -32,4 +36,81 @@ body{
   height: 70%;
   width: 25%; 
   margin: auto;
+
+  display: flex; 
+  flex-direction: column; 
 }
+
+.profile-info-container{
+  background-color: red; 
+  min-height: 40%;
+
+  display: flex; 
+  flex-direction: column; 
+
+  div{
+    background-color: pink; 
+    height: 60%; 
+    width: 100%; 
+    display: flex; 
+
+    img{
+      margin: auto;
+      aspect-ratio: 1 / 1;
+      width: 23%;
+      object-fit: cover;
+      object-position: center center;
+      border-radius: 50%;
+    }
+  }
+
+  h2{
+    text-align: center; 
+    color: var(--white);
+    font-weight: 600;
+  }
+
+  p{
+    text-align: center; 
+    padding: 5px;
+    color: var(--green);
+    font-weight: 700;
+  }
+
+  .profile-bio{
+    color: var(--white);
+    font-weight: 400;
+    padding-top: 10px;
+    font-size: .80rem;
+  }
+}
+
+.social-links-container{
+  background-color: green;
+  height: 60%;
+  /* padding: 20px; */
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-around;
+
+
+  div{
+    background-color: var(--grey700);
+    height: 100%;
+    width: 90%;
+    margin: auto;
+    padding: 15px 0px;
+    border-radius: 10px;
+
+    p{
+      color: var(--white);
+      text-align: center; 
+      font-size: 1rem;
+      font-weight: 600;
+
+    }
+   }
+
+
+}
+
