@@ -26,11 +26,11 @@ a{
 body{
   background-color: var(--grey900);
   width: 100vw; 
-  height: 100vh; 
+  min-height: 100vh; 
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 24px;
+  padding: 1.5rem;
 }
 
 .profile-card-container{
@@ -64,7 +64,7 @@ body{
     }
   }
 
-  h2{
+  h1{
     text-align: center; 
     color: var(--white);
     font-weight: 600;
@@ -72,7 +72,6 @@ body{
   }
 
   p{
-    color: var(--grey700);
     text-align: center; 
     padding: 10px;
     color: var(--green);
@@ -93,7 +92,7 @@ body{
   display: flex; 
   flex-direction: column; 
   justify-content: center;
-  gap: 15px;
+  gap: 0.93rem;
 
   div{
     background-color: var(--grey700);
